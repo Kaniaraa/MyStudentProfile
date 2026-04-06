@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My Student Profile</string>
+    <string-array name="prodi_array">
+        <item>Pilih Program Studi</item>
+        <item>Teknik Sipil</item>
+        <item>Teknik Mesin</item>
+        <item>Teknik Elektro</item>
+        <item>Teknik Informatika</item>
+        <item>Arsitektur</item>
+        <item>Teknik Industri</item>
+    </string-array>
+</resources>
